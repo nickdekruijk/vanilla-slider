@@ -33,6 +33,8 @@ var slider = new Slider({
     interval: 5000,
 });
 ```
+Other options and their defaults: `activeClass: 'active'`, `buttonNextSelector: '.slider-next'`, `buttonPreviousSelector: '.slider-prev'`, `dotContainer: '.slider-dots'`, `dotSelector: '.slider-dot'`, `keyboardEnabled: true`, `pauseOnHover: false` (pause autoplay while the mouse is over the slider), `touchkeys: false` (show the buttons on touch devices), `touchsensitivity: 5` (pixels to swipe before the slide changes) and `touchwipe: true`.
+
 And finaly apply some css, for example
 ```css
 .slider {height:33.333333vw;position:relative}
